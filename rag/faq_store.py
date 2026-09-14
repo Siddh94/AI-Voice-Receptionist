@@ -1,4 +1,4 @@
-"""FAQ RAG store: hybrid semantic search via Pinecone with resilient keyword fallback."""
+﻿"""FAQ RAG store: hybrid semantic search via Pinecone with resilient keyword fallback."""
 from __future__ import annotations
 
 import logging
@@ -29,15 +29,15 @@ def _get_pinecone_index():
     global _pinecone_index
     if _pinecone_index is not None:
         return _pinecone_index
-    if not PINECONE_API_KEY:
+    api_key = (os.getenv("PINECONE_API_KEY") or PINECONE_API_KEY or "").strip()`n    if not api_key:
         return None
     try:
         from pinecone import Pinecone
-        pc = Pinecone(api_key=PINECONE_API_KEY)
+        pc = Pinecone(api_key=api_key)
         _pinecone_index = pc.Index(PINECONE_INDEX_NAME)
         return _pinecone_index
     except Exception as exc:
-        logger.warning("Could not initialize Pinecone client: %s", exc)
+        logger.debug("Could not initialize Pinecone client: %s", exc)
         return None
 
 
@@ -103,3 +103,4 @@ def search_faqs(
             logger.warning("Pinecone query failed, falling back to local: %s", exc)
 
     return search_faqs_local(session, tenant, query, top_k=top_k)
+
