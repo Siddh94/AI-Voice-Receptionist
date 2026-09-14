@@ -1,7 +1,7 @@
-﻿from dotenv import load_dotenv
+﻿from __future__ import annotations
+from dotenv import load_dotenv
 load_dotenv()
 """Gemini LLM client provider abstraction."""
-from __future__ import annotations
 
 import json
 import logging
@@ -115,4 +115,5 @@ def generate_reply(
     except Exception as exc:
         logger.error("All Gemini providers failed: %s", exc)
         return None
+
 
