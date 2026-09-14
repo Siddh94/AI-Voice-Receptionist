@@ -1,0 +1,282 @@
+{
+  "tenant_key": "thalassa_goa",
+  "restaurant_id": "thalassa_goa",
+  "tenant_voice_config": {
+    "display_name": "Thalassa Goa",
+    "official_name": "Thalassa",
+    "common_name": "Thalassa India",
+    "whatsapp_e164": "+917447441771",
+    "inbound_did": "+918035410823",
+    "language_codes": "en-IN,hi-IN",
+    "greeting": "Welcome to Thalassa Goa. How can I help you today?",
+    "ai_disclosure_line": "",
+    "handoff_template": "Hi",
+    "website": "https://thalassaindia.com/",
+    "instagram_url": null,
+    "google_business_profile_url": null,
+    "email": null,
+    "booking_email": null,
+    "cuisine": "Greek / Mediterranean restaurant with sunset views over Chapora River and live performances",
+    "location": {
+      "exact_location": "unverified",
+      "mapped_location": {
+        "area": "Vaddy, Siolim, North Goa",
+        "landmark": "Chapora River Sunset View",
+        "google_maps_name": null
+      }
+    },
+    "phone_numbers": {
+      "landline": null,
+      "mobile": "8956697088"
+    },
+    "whatsapp_number": "+917447441771",
+    "hours": {
+      "days": "Monday - Sunday",
+      "lunch": "16:00",
+      "dinner": "Late night",
+      "seasonality": "All Season",
+      "last_seating": "23:30",
+      "kitchen_closing": "00:00",
+      "source_year_or_season": "2025-2026"
+    },
+    "booking_rules": {
+      "advance_reservations": true,
+      "walk_ins": true,
+      "booking_methods": [
+        "calls",
+        "WhatsApp",
+        "online booking platforms"
+      ],
+      "typical_lead_time": "several days ahead for sunset tables in season",
+      "party_size_rules": null,
+      "large_party_rules": null,
+      "deposit_policy": null,
+      "cancellation_policy": null,
+      "no_show_policy": null,
+      "peak_times": [
+        "sunset window",
+        "weekends",
+        "holidays"
+      ],
+      "booking_restrictions": null,
+      "seating_types": [
+        "open-air clifftop terrace",
+        "tiered seating toward the sea",
+        "cliff-edge/front-row tables",
+        "general tables",
+        "VIP / preferred / stage-side"
+      ],
+      "dress_code": "smart casuals; gentlemen avoid open footwear and shorts",
+      "entry_rules": null,
+      "age_restrictions": null,
+      "parking": "Valet and car parking available",
+      "cover_general_from_inr": 2000,
+      "cover_vip_from_inr": 40000,
+      "vip_detail_whatsapp": "8956697086"
+    }
+  },
+  "tenant_voice_events": [
+    {
+      "title": "Monday to Wednesday: Acoustic & Sunset Chill",
+      "description": "Theme: Acoustic & Sunset Chill. 16:30 - 19:00: Sundowner & Sunset Session (Chillout/Acoustic). 19:00 - 21:30: Greek Folk Dancing (Sirtaki/Hasapiko) & Fire/LED Show. 21:30 - Close: Deep House & Lounge DJ sets.",
+      "booking_notes": "Sundowner starts 16:30. Greek folk dance and LED show from 19:00.",
+      "starts_at": "16:30"
+    },
+    {
+      "title": "Thursday: Greek Cultural & Plate Smashing Night",
+      "description": "Theme: Greek Cultural & Plate Smashing Night. 17:00 - 19:30: Sunset DJ sets & Cocktail Hour. 20:00 - 22:00: Traditional Plate Smashing & Group Folk Dance. 22:00 - Close: Commercial & House DJ sets.",
+      "booking_notes": "Plate smashing and group folk dance run 20:00 - 22:00.",
+      "starts_at": "17:00"
+    },
+    {
+      "title": "Friday: Weekend Kick-Off & Live Acts",
+      "description": "Theme: Weekend Kick-Off & Live Acts. 17:00 - 19:30: Sunset Lounge with Live Saxophone/Percussion. 20:00 - 22:30: Cabaret, Belly Dancing, or LED Spectacles. 22:30 - Close: Resident & Guest DJs (Tech House / Commercial).",
+      "booking_notes": "Live Saxophone at sunset (17:00 - 19:30), Belly Dancing and Cabaret (20:00 - 22:30).",
+      "starts_at": "17:00"
+    },
+    {
+      "title": "Saturday: Signature Night & Guest Artists",
+      "description": "Theme: Signature Night & Guest Artists. 17:00 - 19:00: High-Tempo Sundowner DJ Sets. 20:00 - 22:30: Headline Dance Acts & Fire Performers. 22:30 - Close: Visiting Guest DJs, Bollywood Mixes & Main Stage Party.",
+      "booking_notes": "Headline dance acts and fire performers from 20:00 - 22:30, Guest DJs and Bollywood mixes from 22:30.",
+      "starts_at": "17:00"
+    },
+    {
+      "title": "Sunday: Sunday Sundowner & Sunset Fiesta",
+      "description": "Theme: Sunday Sundowner & Sunset Fiesta. 16:00 - 19:30: The Big Sundowner (Deep/Tech House). 20:00 - 22:00: Full Greek Dance Performance & Plate Smashing. 22:00 - Close: Closing DJ Sets.",
+      "booking_notes": "Big Sundowner starts early at 16:00. Full Greek Dance & Plate Smashing from 20:00 - 22:00.",
+      "starts_at": "16:00"
+    },
+    {
+      "title": "Daily Standard Entertainment Sequence",
+      "description": "Daily phase sequence: Sundowner (16:30 - 19:00) focused on sunset views, cocktails, lounge music. Cultural Acts (19:30 - 20:30) focused on Greek folk dance, belly dance, fire spinners. Signature Event (20:30 - 21:00) focused on Traditional Greek Plate Smashing. Nightlife (21:00 - Close) focused on high-energy DJ sets & open dance floor.",
+      "booking_notes": "Daily standard flow for sunset, cultural acts, plate smashing, and nightlife.",
+      "starts_at": "16:30"
+    }
+  ],
+  "tenant_voice_faq": [
+    {
+      "question": "What is the event schedule for Monday, Tuesday, and Wednesday?",
+      "answer": "Monday to Wednesday theme is Acoustic & Sunset Chill! From 16:30 to 19:00 is Sundowner & Sunset Acoustic session. From 19:00 to 21:30 is Greek Folk Dancing (Sirtaki and Hasapiko) with Fire and LED shows, followed by Deep House & Lounge DJs until close."
+    },
+    {
+      "question": "Monday Tuesday Wednesday ko kya events hote hain?",
+      "answer": "Monday se Wednesday tak Acoustic & Sunset Chill theme rehta hai! 16:30 se 19:00 tak Sunset Acoustic Session, 19:00 se 21:30 tak Greek Folk Dancing (Sirtaki/Hasapiko) aur Fire/LED show, uske baad Deep House DJs."
+    },
+    {
+      "question": "सोमवार से बुधवार के इवेंट्स क्या हैं?",
+      "answer": "सोमवार से बुधवार तक 'एकॉस्टिक एंड सनसेट चिल' थीम रहती है। शाम 4:30 से 7:00 बजे तक सनसेट सेशन, 7:00 से 9:30 बजे तक ग्रीक फोक डांस और फायर/एलईडी शो होता है।"
+    },
+
+    {
+      "question": "What is the event schedule for Thursday?",
+      "answer": "Thursday is Greek Cultural & Plate Smashing Night! From 17:00 to 19:30 are Sunset DJ sets & Cocktail Hour. From 20:00 to 22:00 is Traditional Plate Smashing & Group Folk Dance, followed by Commercial & House DJs until close."
+    },
+    {
+      "question": "Thursday ko kya schedule hai?",
+      "answer": "Thursday ko Greek Cultural & Plate Smashing Night hoti hai! 17:00 se 19:30 Sunset DJ sets, 20:00 se 22:00 Traditional Plate Smashing aur Group Folk Dance, fir 22:00 se Commercial & House DJs."
+    },
+    {
+      "question": "गुरुवार का शेड्यूल क्या है?",
+      "answer": "गुरुवार को 'ग्रीक कल्चरल एंड प्लेट स्मैशिंग नाइट' होती है! 8:00 से 10:00 बजे तक ट्रेडिशनल प्लेट स्मैशिंग और ग्रुप फोक डांस होता है।"
+    },
+
+    {
+      "question": "What is the event schedule for Friday?",
+      "answer": "Friday is Weekend Kick-Off & Live Acts! From 17:00 to 19:30 is Sunset Lounge with Live Saxophone & Percussion. From 20:00 to 22:30 are Cabaret, Belly Dancing, or LED Spectacles, followed by Resident & Guest DJs until close."
+    },
+    {
+      "question": "Friday ko kya schedule aur live show hai?",
+      "answer": "Friday ko Weekend Kick-Off hota hai! 17:00 se 19:30 Live Saxophone sunset session, 20:00 se 22:30 Cabaret, Belly Dancing aur LED shows, uske baad Resident & Guest DJs."
+    },
+    {
+      "question": "शुक्रवार का इवेंट शेड्यूल क्या है?",
+      "answer": "शुक्रवार को 'वीकेंड किक-ऑफ एंड लाइव एक्ट्स' होता है। शाम 5:00 बजे लाइव सैक्सोफोन, रात 8:00 से 10:30 बजे तक बेली डांसिंग और कैबरे शो होता है।"
+    },
+
+    {
+      "question": "What is the event schedule for Saturday?",
+      "answer": "Saturday is Signature Night & Guest Artists! From 17:00 to 19:00 are High-Tempo Sundowner DJ sets. From 20:00 to 22:30 are Headline Dance Acts & Fire Performers, followed by Visiting Guest DJs, Bollywood Mixes & Main Stage Party until close."
+    },
+    {
+      "question": "Saturday ko kya event aur party hoti hai?",
+      "answer": "Saturday ko Signature Night & Guest Artists party hoti hai! 17:00 se 19:00 High-Tempo Sundowner, 20:00 se 22:30 Headline Dance Acts & Fire Performers, 22:30 se Guest DJs aur Bollywood Mixes on main stage."
+    },
+    {
+      "question": "शनिवार का इवेंट और शो क्या है?",
+      "answer": "शनिवार को 'सिग्नेचर नाइट' होती है! 8:00 से 10:30 बजे तक हेडलाइन डांस एक्ट्स और फायर परफॉर्मर्स, फिर 10:30 बजे से बॉलीवुड मिक्स और मेन स्टेज पार्टी।"
+    },
+
+    {
+      "question": "What is the event schedule for Sunday?",
+      "answer": "Sunday is Sunday Sundowner & Sunset Fiesta! Starts early from 16:00 to 19:30 with The Big Sundowner (Deep/Tech House). From 20:00 to 22:00 is Full Greek Dance Performance & Plate Smashing, followed by closing DJ sets."
+    },
+    {
+      "question": "Sunday ko kya program hai?",
+      "answer": "Sunday ko Sunday Sundowner & Sunset Fiesta hota hai! 16:00 se Big Sundowner start hota hai, 20:00 se 22:00 Full Greek Dance Performance aur Plate Smashing hoti hai."
+    },
+    {
+      "question": "रविवार का कार्यक्रम क्या है?",
+      "answer": "रविवार को 'सनसेट फिएस्टा' होता है! शाम 4:00 बजे से बिग सनडाउनर और रात 8:00 से 10:00 बजे तक ग्रीक डांस और प्लेट स्मैशिंग होती है।"
+    },
+
+    {
+      "question": "What is the daily sequence of events?",
+      "answer": "Our daily entertainment flow: 16:30 to 19:00 is Sundowner for sunset views & lounge music; 19:30 to 20:30 are Cultural Acts (Greek folk dance, belly dance, fire spinners); 20:30 to 21:00 is Signature Plate Smashing; 21:00 to Close is Nightlife & open dance floor."
+    },
+    {
+      "question": "Daily event timing kya hai?",
+      "answer": "Daily timeline: 16:30-19:00 Sundowner, 19:30-20:30 Cultural Acts (Greek dance, belly dance, fire spinners), 20:30-21:00 Plate Smashing, 21:00-Close Nightlife DJ party."
+    },
+
+    {
+      "question": "When is plate smashing conducted?",
+      "answer": "Plate Smashing takes place on Thursday and Sunday nights from 20:00 to 22:00, and as our daily signature event between 20:30 and 21:00."
+    },
+    {
+      "question": "Plate smashing kitne baje hoti hai?",
+      "answer": "Plate Smashing mainly Thursday aur Sunday ko 20:00 se 22:00 ke beech, aur daily signature show 20:30 se 21:00 ke beech hoti hai."
+    },
+
+    {
+      "question": "How do I reserve a table?",
+      "answer": "Tell me the date, day, and time you want, and whether you want a general table or VIP / preferred. I will guide you, then you WhatsApp us at +91 74474 41771 and just send Hi to confirm."
+    },
+    {
+      "question": "Table booking kaise kare?",
+      "answer": "Aap mujhe date, time aur seating type bataiye. Main help karunga, fir booking confirm karne ke liye bas +91 74474 41771 par WhatsApp karke Hi bhej dejiye."
+    },
+    {
+      "question": "टेबल बुकिंग कैसे करें?",
+      "answer": "आप मुझे तारीख, समय और टेबल टाइप बता दीजिए। बुकिंग कन्फर्म करने के लिए +91 74474 41771 पर व्हाट्सएप करके हाय भेजें।"
+    },
+
+    {
+      "question": "What is the cover charge?",
+      "answer": "For a general table, cover begins at two thousand rupees per seat — that is the single general option. VIP or preferred begins around forty thousand. For more VIP detail, message 8956697086."
+    },
+    {
+      "question": "Cover charge kitna hai?",
+      "answer": "General table ka cover 2,000 rupees per seat se start hota hai. VIP ya preferred table ka 40,000 rupees se start hota hai. VIP details ke liye 8956697086 par WhatsApp karein."
+    },
+    {
+      "question": "कवर चार्ज कितना है?",
+      "answer": "जनरल टेबल का कवर चार्ज 2,000 रुपये प्रति सीट से शुरू होता है। वीआईपी टेबल का 40,000 रुपये से शुरू होता है।"
+    },
+
+    {
+      "question": "Do you accept walk-ins?",
+      "answer": "Yes, we take walk-ins. Table availability and location depend on the day. Cover details for non-reservations are shared when you arrive, based on party size, date, time, and current rates."
+    },
+    {
+      "question": "Bina booking ke aa sakte hain kya?",
+      "answer": "Haan, walk-ins allowed hain. Table availability spot par depend karti hai. Cover charge ki details wahan aane par mil jayengi."
+    },
+
+    {
+      "question": "Is there a dress code?",
+      "answer": "Smart casuals. Gentlemen, please avoid open footwear and shorts."
+    },
+    {
+      "question": "Dress code kya hai?",
+      "answer": "Smart casuals dress code hai. Gentlemen kripya open footwear ya shorts avoid karein."
+    },
+
+    {
+      "question": "What WhatsApp number should I use?",
+      "answer": "WhatsApp +91 74474 41771 and just send Hi. Our team replies there. For more VIP details only, you may message 8956697086."
+    },
+    {
+      "question": "WhatsApp number kya hai?",
+      "answer": "Aap +91 74474 41771 par WhatsApp karke Hi bhej sakte hain. VIP tables ke liye 8956697086 par message karein."
+    },
+
+    {
+      "question": "Where are you located?",
+      "answer": "Thalassa Siolim, North Goa — Vaddy, Siolim area overlooking Chapora River."
+    },
+    {
+      "question": "Location kya hai?",
+      "answer": "Thalassa North Goa mein Vaddy, Siolim area mein Chapora River sunset view ke paas hai."
+    },
+
+    {
+      "question": "What cuisine do you serve?",
+      "answer": "Greek and Mediterranean cuisine at Thalassa Siolim."
+    },
+
+    {
+      "question": "Can I book for a large group?",
+      "answer": "Yes — tell me your date, time, and party size, and whether you want general or VIP seating. Then WhatsApp +91 74474 41771 and send Hi so the team can confirm."
+    },
+
+    {
+      "question": "Is parking available?",
+      "answer": "Yes, parking and valet parking facilities are available at Thalassa Siolim."
+    },
+
+    {
+      "question": "What is the best time for sunset view?",
+      "answer": "Sundowner sessions begin around 16:30 to 17:00. We recommend arriving by 16:30 for the best sunset view over Chapora River."
+    }
+  ]
+}

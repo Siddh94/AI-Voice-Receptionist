@@ -1,0 +1,45 @@
+version: '3.8'
+
+services:
+  voice-api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - VOICE_DATABASE_URL=postgresql://voice_user:voice_pass@postgres:5432/voice_db
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - SARVAM_API_KEY=${SARVAM_API_KEY}
+      - LIVEKIT_URL=${LIVEKIT_URL}
+      - LIVEKIT_API_KEY=${LIVEKIT_API_KEY}
+      - LIVEKIT_API_SECRET=${LIVEKIT_API_SECRET}
+    depends_on:
+      - postgres
+    restart: unless-stopped
+
+  voice-worker:
+    build: .
+    command: python worker/agent.py start
+    environment:
+      - VOICE_DATABASE_URL=postgresql://voice_user:voice_pass@postgres:5432/voice_db
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - SARVAM_API_KEY=${SARVAM_API_KEY}
+      - LIVEKIT_URL=${LIVEKIT_URL}
+      - LIVEKIT_API_KEY=${LIVEKIT_API_KEY}
+      - LIVEKIT_API_SECRET=${LIVEKIT_API_SECRET}
+    depends_on:
+      - postgres
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_DB: voice_db
+      POSTGRES_USER: voice_user
+      POSTGRES_PASSWORD: voice_pass
+    volumes:
+      - postgres_voice_data:/var/lib/postgresql/data
+    ports:
+      - "5433:5432"
+
+volumes:
+  postgres_voice_data:
