@@ -1,3 +1,5 @@
+﻿from dotenv import load_dotenv
+load_dotenv()
 """Gemini LLM client provider abstraction."""
 from __future__ import annotations
 
@@ -63,7 +65,7 @@ def generate_reply(
         f"FAQ_HITS (use ONLY if relevant; otherwise ignore):\n{faq_block}\n\n"
         f"Recent conversation:\n{hist}\n"
         f"user: {user_message}\n"
-        "assistant (1–2 spoken sentences only. "
+        "assistant (1â€“2 spoken sentences only. "
         "Answer ONLY with facts from APPROVED FACTS or FAQ_HITS. "
         "If unsure or not listed, say you don't exactly know about that and ask them to "
         "send Hi on WhatsApp to the same number they called. "
@@ -86,7 +88,7 @@ def generate_reply(
             ),
         )
         text = (getattr(resp, "text", None) or "").strip()
-        text = re.sub(r"^[\s*•\-]+", "", text)
+        text = re.sub(r"^[\s*â€¢\-]+", "", text)
         if text and not reply_looks_ungrounded(text):
             return text
         return None
@@ -106,10 +108,11 @@ def generate_reply(
             generation_config={"temperature": 0.1, "max_output_tokens": 100},
         )
         text = (getattr(resp, "text", None) or "").strip()
-        text = re.sub(r"^[\s*•\-]+", "", text)
+        text = re.sub(r"^[\s*â€¢\-]+", "", text)
         if text and not reply_looks_ungrounded(text):
             return text
         return None
     except Exception as exc:
         logger.error("All Gemini providers failed: %s", exc)
         return None
+

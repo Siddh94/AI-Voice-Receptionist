@@ -1,3 +1,5 @@
+﻿from dotenv import load_dotenv
+load_dotenv()
 """Interactive CLI chat tool to test the voice brain locally."""
 import sys
 from brain.agent_brain import VoiceAgentBrain, get_time_of_day_greeting
@@ -10,7 +12,7 @@ def main():
     brain = VoiceAgentBrain(tenant=tenant)
 
     print("=" * 60)
-    print(f"🎙️  Voice Agent Interactive CLI [Tenant: {tenant}]")
+    print(f"ðŸŽ™ï¸  Voice Agent Interactive CLI [Tenant: {tenant}]")
     print(f"Bot: {get_time_of_day_greeting('Thalassa')}")
     print("Type your questions below. Type 'exit' to quit.")
     print("=" * 60)
@@ -31,7 +33,7 @@ def main():
             ms = result.get("brain_ms", 0)
 
             print(f"Agent: {reply}")
-            print(f"  └── [Route: {route} | Latency: {ms}ms]")
+            print(f"  â””â”€â”€ [Route: {route} | Latency: {ms}ms]")
 
             history.append({"role": "user", "content": user_input})
             history.append({"role": "assistant", "content": reply})
@@ -43,3 +45,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

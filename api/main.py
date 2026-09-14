@@ -1,3 +1,5 @@
+﻿from dotenv import load_dotenv
+load_dotenv()
 """Standalone Voice Agent REST API server."""
 from datetime import datetime
 from typing import Any, Optional
@@ -51,7 +53,7 @@ def health():
     return {"status": "healthy", "service": "voice-reception-agent"}
 
 
-# ── DID Routing ─────────────────────────────────────────────────────────────
+# â”€â”€ DID Routing â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
 
 @app.get("/api/voice/resolve-did")
@@ -87,7 +89,7 @@ def resolve_voice_did(did: str = Query(..., min_length=5), db: Session = Depends
     }
 
 
-# ── Tenant Configuration ────────────────────────────────────────────────────
+# â”€â”€ Tenant Configuration â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
 
 @app.get("/api/tenants/{tenant}/voice/config")
@@ -163,7 +165,7 @@ def get_voice_pack(tenant: str, db: Session = Depends(get_db)):
     }
 
 
-# ── Events Management ───────────────────────────────────────────────────────
+# â”€â”€ Events Management â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
 
 @app.get("/api/tenants/{tenant}/voice/events")
@@ -221,7 +223,7 @@ def delete_voice_event(tenant: str, event_id: str, db: Session = Depends(get_db)
     return {"success": True}
 
 
-# ── FAQs & RAG ──────────────────────────────────────────────────────────────
+# â”€â”€ FAQs & RAG â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
 
 @app.get("/api/tenants/{tenant}/voice/faqs")
@@ -280,7 +282,7 @@ def search_voice_faqs(
     return {"success": True, "data": hits}
 
 
-# ── Direct Text Chat (Webhooks / Text Testing) ──────────────────────────────
+# â”€â”€ Direct Text Chat (Webhooks / Text Testing) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
 
 @app.post("/api/tenants/{tenant}/voice/chat")
@@ -293,7 +295,7 @@ def voice_chat(
     return brain.chat_turn(request.message, history=request.history, db_session=db)
 
 
-# ── WhatsApp Handoff ────────────────────────────────────────────────────────
+# â”€â”€ WhatsApp Handoff â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
 
 @app.post("/api/tenants/{tenant}/voice/handoff/whatsapp")
@@ -309,7 +311,7 @@ def voice_whatsapp_handoff(
     return {"success": True, "data": data}
 
 
-# ── Call Logs & Transcripts ─────────────────────────────────────────────────
+# â”€â”€ Call Logs & Transcripts â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
 
 @app.get("/api/tenants/{tenant}/voice/calls")
@@ -333,3 +335,4 @@ def list_call_logs(
             for log in logs
         ],
     }
+
