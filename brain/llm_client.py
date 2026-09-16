@@ -4,7 +4,9 @@ load_dotenv()
 """Gemini LLM client provider abstraction."""
 
 import json
-import logging`nimport warnings`nwarnings.filterwarnings("ignore", category=FutureWarning)
+import logging
+import warnings
+warnings.filterwarnings('ignore', category=FutureWarning)
 import os
 import re
 from typing import Optional
@@ -115,6 +117,7 @@ def generate_reply(
     except Exception as exc:
         logger.error("All Gemini providers failed: %s", exc)
         return None
+
 
 
 

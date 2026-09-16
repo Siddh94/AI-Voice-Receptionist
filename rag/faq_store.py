@@ -29,7 +29,8 @@ def _get_pinecone_index():
     global _pinecone_index
     if _pinecone_index is not None:
         return _pinecone_index
-    api_key = (os.getenv("PINECONE_API_KEY") or PINECONE_API_KEY or "").strip()`n    if not api_key:
+    api_key = (os.getenv('PINECONE_API_KEY') or PINECONE_API_KEY or '').strip()
+    if not api_key:
         return None
     try:
         from pinecone import Pinecone
@@ -103,4 +104,5 @@ def search_faqs(
             logger.warning("Pinecone query failed, falling back to local: %s", exc)
 
     return search_faqs_local(session, tenant, query, top_k=top_k)
+
 
